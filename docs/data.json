@@ -1598,8 +1598,11 @@
           "away": "C.M.B. PORTO TORRES",
           "date": "2026-11-28",
           "time": "18:00",
-          "status": "designata",
-          "score": null,
+          "status": "ufficioso",
+          "score": {
+            "home": 74,
+            "away": 66
+          },
           "referees": [
             "MAMELI MARCO di ITTIRI (SS)",
             "MANCA MARIO di SASSARI (SS)"
@@ -1612,8 +1615,11 @@
           "away": "FERRINI PISANO ARREDAMENTI",
           "date": "2026-11-28",
           "time": "20:30",
-          "status": "designata",
-          "score": null,
+          "status": "ufficioso",
+          "score": {
+            "home": 86,
+            "away": 84
+          },
           "referees": [
             "FIORIN GIANMARCO di CABRAS (OR)",
             "GAVINI ANTONIO di SASSARI (SS)"
@@ -1626,8 +1632,11 @@
           "away": "FISIOKONS AUREA SASSARI",
           "date": "2026-11-28",
           "time": "18:30",
-          "status": "designata",
-          "score": null,
+          "status": "ufficioso",
+          "score": {
+            "home": 64,
+            "away": 107
+          },
           "referees": [
             "FARCI NICOLA di SETTIMO SAN PIETRO (CA)",
             "SOLINAS RICCARDO di SESTU (CA)"
@@ -1640,8 +1649,11 @@
           "away": "PALL. NUORO",
           "date": "2026-11-28",
           "time": "18:00",
-          "status": "designata",
-          "score": null,
+          "status": "ufficioso",
+          "score": {
+            "home": 78,
+            "away": 84
+          },
           "referees": [
             "FARCI DANIELE di CAGLIARI (CA)",
             "PUTZULU ALBERTO di QUARTU SANT'ELENA (CA)"
@@ -1654,8 +1666,11 @@
           "away": "POL. DINAMO",
           "date": "2026-11-28",
           "time": "18:00",
-          "status": "designata",
-          "score": null,
+          "status": "ufficioso",
+          "score": {
+            "home": 91,
+            "away": 76
+          },
           "referees": [
             "LACONI MARCO di VILLASIMIUS (SU)",
             "SEU CLAUDIA di QUARTUCCIU (CA)"
@@ -2758,5 +2773,5 @@
     }
   },
   "fip_url": "https://fip.it/risultati/?group=campionati-regionali&regione_codice=SA&comitato_codice=RSA&sesso=M&codice_campionato=C1&codice_fase=1&codice_girone=85305&codice_ar=1&giornata=1",
-  "updated_at": "2026-11-27T13:50:26+00:00"
+  "updated_at": "2026-11-28T22:16:10+00:00"
 }
