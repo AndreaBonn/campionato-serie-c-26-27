@@ -337,9 +337,12 @@
         }
       },
       "changes": [],
-      "status": "designata-nonvisibile",
-      "status_text": "Gara designata: la designazione non è ancora visibile",
-      "referees": [],
+      "status": "designata",
+      "status_text": "Gara designata: la designazione è visibile",
+      "referees": [
+        "FIORIN GIANMARCO di CABRAS (OR)",
+        "FORTUNATO DIEGO di OLBIA (SS)"
+      ],
       "score": null,
       "sanctions": [],
       "fip_opponent": "CAMPING LA SALINA CALASETTA"
@@ -1731,9 +1734,12 @@
           "away": "BASKET S. ORSOLA",
           "date": "2026-12-05",
           "time": "19:00",
-          "status": "designata-nonvisibile",
+          "status": "designata",
           "score": null,
-          "referees": [],
+          "referees": [
+            "SADDI NICOLA di QUARTU SANT'ELENA (CA)",
+            "SEU ALESSANDRA di QUARTUCCIU (CA)"
+          ],
           "sanctions": []
         },
         {
@@ -1742,9 +1748,12 @@
           "away": "SEF TORRES",
           "date": "2026-12-05",
           "time": "17:30",
-          "status": "designata-nonvisibile",
+          "status": "designata",
           "score": null,
-          "referees": [],
+          "referees": [
+            "COCCO ALESSANDRO di QUARTU SANT'ELENA (CA)",
+            "PUTZULU ALBERTO di QUARTU SANT'ELENA (CA)"
+          ],
           "sanctions": []
         },
         {
@@ -1753,9 +1762,12 @@
           "away": "CUS CAGLIARI",
           "date": "2026-12-05",
           "time": "18:00",
-          "status": "designata-nonvisibile",
+          "status": "designata",
           "score": null,
-          "referees": [],
+          "referees": [
+            "FIORIN GIANMARCO di CABRAS (OR)",
+            "FORTUNATO DIEGO di OLBIA (SS)"
+          ],
           "sanctions": []
         },
         {
@@ -1764,9 +1776,12 @@
           "away": "BASKET ANTONIANUM",
           "date": "2026-12-05",
           "time": "20:00",
-          "status": "designata-nonvisibile",
+          "status": "designata",
           "score": null,
-          "referees": [],
+          "referees": [
+            "MAMELI MARCO di ITTIRI (SS)",
+            "MANCA MARIO di SASSARI (SS)"
+          ],
           "sanctions": []
         }
       ],
@@ -2779,5 +2794,5 @@
     }
   },
   "fip_url": "https://fip.it/risultati/?group=campionati-regionali&regione_codice=SA&comitato_codice=RSA&sesso=M&codice_campionato=C1&codice_fase=1&codice_girone=85305&codice_ar=1&giornata=1",
-  "updated_at": "2026-11-29T22:18:00+00:00"
+  "updated_at": "2026-11-30T21:26:28+00:00"
 }
