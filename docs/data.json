@@ -1712,9 +1712,12 @@
           "away": "OLIMPIA CAGLIARI",
           "date": "2026-12-06",
           "time": "18:30",
-          "status": "designata-nonvisibile",
+          "status": "designata",
           "score": null,
-          "referees": [],
+          "referees": [
+            "FARCI NICOLA di SETTIMO SAN PIETRO (CA)",
+            "SOLINAS RICCARDO di SESTU (CA)"
+          ],
           "sanctions": []
         },
         {
@@ -1723,9 +1726,12 @@
           "away": "SCUOLA BASKET CARBONIA",
           "date": "2026-12-06",
           "time": "18:00",
-          "status": "designata-nonvisibile",
+          "status": "designata",
           "score": null,
-          "referees": [],
+          "referees": [
+            "CRISTIANI NICOLAS di SASSARI (SS)",
+            "GAVINI ANTONIO di SASSARI (SS)"
+          ],
           "sanctions": []
         },
         {
@@ -2794,5 +2800,5 @@
     }
   },
   "fip_url": "https://fip.it/risultati/?group=campionati-regionali&regione_codice=SA&comitato_codice=RSA&sesso=M&codice_campionato=C1&codice_fase=1&codice_girone=85305&codice_ar=1&giornata=1",
-  "updated_at": "2026-11-30T21:26:28+00:00"
+  "updated_at": "2026-12-01T16:01:46+00:00"
 }
