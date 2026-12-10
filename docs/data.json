@@ -337,8 +337,8 @@
         }
       },
       "changes": [],
-      "status": "ufficioso",
-      "status_text": "Risultato ufficioso",
+      "status": "omologata",
+      "status_text": "",
       "referees": [
         "FIORIN GIANMARCO di CABRAS (OR)",
         "FORTUNATO DIEGO di OLBIA (SS)"
@@ -1724,7 +1724,7 @@
           "away": "OLIMPIA CAGLIARI",
           "date": "2026-12-06",
           "time": "18:30",
-          "status": "ufficioso",
+          "status": "omologata",
           "score": {
             "home": 80,
             "away": 72
@@ -1741,7 +1741,7 @@
           "away": "SCUOLA BASKET CARBONIA",
           "date": "2026-12-06",
           "time": "18:00",
-          "status": "ufficioso",
+          "status": "omologata",
           "score": {
             "home": 70,
             "away": 57
@@ -1758,7 +1758,7 @@
           "away": "BASKET S. ORSOLA",
           "date": "2026-12-05",
           "time": "19:00",
-          "status": "ufficioso",
+          "status": "omologata",
           "score": {
             "home": 83,
             "away": 85
@@ -1767,7 +1767,9 @@
             "SADDI NICOLA di QUARTU SANT'ELENA (CA)",
             "SEU ALESSANDRA di QUARTUCCIU (CA)"
           ],
-          "sanctions": []
+          "sanctions": [
+            "soc. A.S.D. PALL. NUORO:Ammenda di Euro 133.00 per offese verbali collettive frequenti dei propri sostenitori nei confronti degli arbitri [art. 27,4bd RG rec.]"
+          ]
         },
         {
           "n": 58,
@@ -1775,7 +1777,7 @@
           "away": "SEF TORRES",
           "date": "2026-12-05",
           "time": "17:30",
-          "status": "ufficioso",
+          "status": "omologata",
           "score": {
             "home": 89,
             "away": 79
@@ -1784,7 +1786,9 @@
             "COCCO ALESSANDRO di QUARTU SANT'ELENA (CA)",
             "PUTZULU ALBERTO di QUARTU SANT'ELENA (CA)"
           ],
-          "sanctions": []
+          "sanctions": [
+            "soc. POLISPORTIVA DINAMO SSD ARL:Ammonizione per ritardata consegna del tablet [art. 40,1a RG]"
+          ]
         },
         {
           "n": 59,
@@ -1792,7 +1796,7 @@
           "away": "CUS CAGLIARI",
           "date": "2026-12-05",
           "time": "18:00",
-          "status": "ufficioso",
+          "status": "omologata",
           "score": {
             "home": 57,
             "away": 66
@@ -1809,7 +1813,7 @@
           "away": "BASKET ANTONIANUM",
           "date": "2026-12-05",
           "time": "20:00",
-          "status": "ufficioso",
+          "status": "omologata",
           "score": {
             "home": 99,
             "away": 75
@@ -1906,7 +1910,7 @@
           "score": null,
           "referees": [
             "ATZENI GIANLUCA di ARBUS (SU)",
-            "FORTUNATO DIEGO di OLBIA (SS)"
+            "FANCELLU MATTEO di SASSARI (SS)"
           ],
           "sanctions": []
         }
@@ -2709,123 +2713,123 @@
   "standings": [
     {
       "position": 1,
-      "team": "OLIMPIA CAGLIARI",
-      "points": 14,
-      "played": 9,
-      "won": 7,
+      "team": "BASKET S. ORSOLA",
+      "points": 16,
+      "played": 10,
+      "won": 8,
       "lost": 2,
-      "points_for": 730,
-      "points_against": 647
+      "points_for": 757,
+      "points_against": 719
     },
     {
       "position": 2,
-      "team": "BASKET S. ORSOLA",
-      "points": 14,
-      "played": 9,
-      "won": 7,
+      "team": "FERRINI PISANO ARREDAMENTI",
+      "points": 16,
+      "played": 10,
+      "won": 8,
       "lost": 2,
-      "points_for": 672,
-      "points_against": 636
+      "points_for": 818,
+      "points_against": 686
     },
     {
       "position": 3,
-      "team": "FERRINI PISANO ARREDAMENTI",
+      "team": "OLIMPIA CAGLIARI",
       "points": 14,
-      "played": 9,
+      "played": 10,
       "won": 7,
-      "lost": 2,
-      "points_for": 738,
-      "points_against": 614
+      "lost": 3,
+      "points_for": 802,
+      "points_against": 727
     },
     {
       "position": 4,
       "team": "PALL. NUORO",
       "points": 14,
-      "played": 9,
+      "played": 10,
       "won": 7,
-      "lost": 2,
-      "points_for": 757,
-      "points_against": 687
+      "lost": 3,
+      "points_for": 840,
+      "points_against": 772
     },
     {
       "position": 5,
       "team": "FISIOKONS AUREA SASSARI",
-      "points": 10,
-      "played": 9,
-      "won": 5,
+      "points": 12,
+      "played": 10,
+      "won": 6,
       "lost": 4,
-      "points_for": 733,
-      "points_against": 692
+      "points_for": 832,
+      "points_against": 767
     },
     {
       "position": 6,
       "team": "SEF TORRES",
       "points": 10,
-      "played": 9,
+      "played": 10,
       "won": 5,
-      "lost": 4,
-      "points_for": 717,
-      "points_against": 687
+      "lost": 5,
+      "points_for": 796,
+      "points_against": 776
     },
     {
       "position": 7,
-      "team": "SCUOLA BASKET CARBONIA",
+      "team": "POL. DINAMO",
       "points": 8,
-      "played": 9,
+      "played": 10,
       "won": 4,
-      "lost": 5,
-      "points_for": 627,
-      "points_against": 731
+      "lost": 6,
+      "points_for": 821,
+      "points_against": 853
     },
     {
       "position": 8,
-      "team": "CAMPING LA SALINA CALASETTA",
-      "points": 6,
-      "played": 9,
-      "won": 3,
+      "team": "SCUOLA BASKET CARBONIA",
+      "points": 8,
+      "played": 10,
+      "won": 4,
       "lost": 6,
-      "points_for": 703,
-      "points_against": 739
+      "points_for": 684,
+      "points_against": 801
     },
     {
       "position": 9,
-      "team": "POL. DINAMO",
+      "team": "CUS CAGLIARI",
       "points": 6,
-      "played": 9,
+      "played": 10,
       "won": 3,
-      "lost": 6,
-      "points_for": 732,
-      "points_against": 774
+      "lost": 7,
+      "points_for": 630,
+      "points_against": 738
     },
     {
       "position": 10,
-      "team": "BASKET ANTONIANUM",
-      "points": 4,
-      "played": 9,
-      "won": 2,
+      "team": "CAMPING LA SALINA CALASETTA",
+      "points": 6,
+      "played": 10,
+      "won": 3,
       "lost": 7,
-      "points_for": 618,
-      "points_against": 642
+      "points_for": 760,
+      "points_against": 805
     },
     {
       "position": 11,
-      "team": "CUS CAGLIARI",
-      "points": 4,
-      "played": 9,
-      "won": 2,
+      "team": "C.M.B. PORTO TORRES",
+      "points": 6,
+      "played": 10,
+      "won": 3,
       "lost": 7,
-      "points_for": 564,
-      "points_against": 681
+      "points_for": 696,
+      "points_against": 744
     },
     {
       "position": 12,
-      "team": "C.M.B. PORTO TORRES",
+      "team": "BASKET ANTONIANUM",
       "points": 4,
-      "played": 9,
+      "played": 10,
       "won": 2,
-      "lost": 7,
-      "points_for": 626,
-      "points_against": 687
+      "lost": 8,
+      "points_for": 693,
+      "points_against": 741
     }
   ],
   "notices": [],
@@ -2848,5 +2852,5 @@
     }
   },
   "fip_url": "https://fip.it/risultati/?group=campionati-regionali&regione_codice=SA&comitato_codice=RSA&sesso=M&codice_campionato=C1&codice_fase=1&codice_girone=85305&codice_ar=1&giornata=1",
-  "updated_at": "2026-12-08T23:32:08+00:00"
+  "updated_at": "2026-12-10T19:39:23+00:00"
 }
