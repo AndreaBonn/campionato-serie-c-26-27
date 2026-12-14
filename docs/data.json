@@ -371,13 +371,16 @@
         }
       },
       "changes": [],
-      "status": "designata",
-      "status_text": "Gara designata: la designazione è visibile",
+      "status": "ufficioso",
+      "status_text": "Risultato ufficioso",
       "referees": [
         "FARCI DANIELE di CAGLIARI (CA)",
         "SEU ALESSANDRA di QUARTUCCIU (CA)"
       ],
-      "score": null,
+      "score": {
+        "home": 71,
+        "away": 89
+      },
       "sanctions": [],
       "fip_opponent": "FISIOKONS AUREA SASSARI"
     },
@@ -1887,8 +1890,11 @@
           "away": "FISIOKONS AUREA SASSARI",
           "date": "2026-12-13",
           "time": "18:00",
-          "status": "designata",
-          "score": null,
+          "status": "ufficioso",
+          "score": {
+            "home": 71,
+            "away": 89
+          },
           "referees": [
             "FARCI DANIELE di CAGLIARI (CA)",
             "SEU ALESSANDRA di QUARTUCCIU (CA)"
@@ -1901,8 +1907,11 @@
           "away": "C.M.B. PORTO TORRES",
           "date": "2026-12-13",
           "time": "18:30",
-          "status": "designata",
-          "score": null,
+          "status": "ufficioso",
+          "score": {
+            "home": 76,
+            "away": 75
+          },
           "referees": [
             "FARCI NICOLA di SETTIMO SAN PIETRO (CA)",
             "SEU CLAUDIA di QUARTUCCIU (CA)"
@@ -1915,8 +1924,11 @@
           "away": "SCUOLA BASKET CARBONIA",
           "date": "2026-12-13",
           "time": "17:30",
-          "status": "designata",
-          "score": null,
+          "status": "ufficioso",
+          "score": {
+            "home": 110,
+            "away": 82
+          },
           "referees": [
             "ATZENI GIANLUCA di ARBUS (SU)",
             "FANCELLU MATTEO di SASSARI (SS)"
@@ -2861,5 +2873,5 @@
     }
   },
   "fip_url": "https://fip.it/risultati/?group=campionati-regionali&regione_codice=SA&comitato_codice=RSA&sesso=M&codice_campionato=C1&codice_fase=1&codice_girone=85305&codice_ar=1&giornata=1",
-  "updated_at": "2026-12-13T00:05:20+00:00"
+  "updated_at": "2026-12-14T05:56:08+00:00"
 }
