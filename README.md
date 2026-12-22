@@ -10,7 +10,7 @@ Pagina web con le 22 partite del CUS Cagliari nella Serie C regionale sarda, agg
 
 La pagina è pubblicata su **https://andreabonn.github.io/campionato-serie-c-26-27/** e si può installare sul telefono come app.
 
-Un job di GitHub Actions legge le pagine dei risultati di fip.it ogni 4 ore, e ogni ora il sabato e la domenica dalle 17 a mezzanotte. A ogni lettura aggiorna:
+Un job di GitHub Actions legge le pagine dei risultati di fip.it ogni 4 ore. A ogni lettura aggiorna:
 
 - giorno, ora e campo di ogni gara, segnalando cosa è cambiato rispetto al comunicato ufficiale;
 - gli arbitri, appena la FIP li pubblica;
@@ -138,7 +138,6 @@ Un solo workflow, `.github/workflows/sync-fip.yml`, parte a ogni push su `main`,
 | Quando | Cron (UTC) |
 |---|---|
 | Ogni 4 ore | `17 */4 * * *` |
-| Sabato e domenica, ogni ora dalle 17 a mezzanotte ora italiana | `47 15-23 * * 0,6` |
 
 Il job esegue i test Python e JavaScript, lancia `fip-calendar`, committa `data.json` e `calendario.ics` se sono cambiati, marca la versione del service worker e pubblica `docs/` su GitHub Pages.
 

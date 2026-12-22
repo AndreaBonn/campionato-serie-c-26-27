@@ -5,8 +5,6 @@ on:
   schedule:
     # every 4 hours, off the hour to avoid the top-of-hour queue
     - cron: "17 */4 * * *"
-    # game days: hourly on Sat/Sun; 15-23 UTC covers 17-24 Italian time in CEST and CET
-    - cron: "47 15-23 * * 0,6"
   push:
     branches: [main]
   workflow_dispatch:
